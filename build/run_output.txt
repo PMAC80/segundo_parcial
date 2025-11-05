@@ -1,0 +1,68 @@
+
+--- Gestión de Compra de Materia Prima (C++) ---
+1. Cargar Artículos (sample)
+2. Cargar Proveedores (sample)
+3. Cargar Empleados (sample)
+4. Crear Pedido ejemplo
+5. Mostrar Pedidos
+0. Salir
+Elija una opción: Artículos cargados
+
+--- Gestión de Compra de Materia Prima (C++) ---
+1. Cargar Artículos (sample)
+2. Cargar Proveedores (sample)
+3. Cargar Empleados (sample)
+4. Crear Pedido ejemplo
+5. Mostrar Pedidos
+0. Salir
+Elija una opción: Proveedores cargados
+
+--- Gestión de Compra de Materia Prima (C++) ---
+1. Cargar Artículos (sample)
+2. Cargar Proveedores (sample)
+3. Cargar Empleados (sample)
+4. Crear Pedido ejemplo
+5. Mostrar Pedidos
+0. Salir
+Elija una opción: Empleados cargados
+
+--- Gestión de Compra de Materia Prima (C++) ---
+1. Cargar Artículos (sample)
+2. Cargar Proveedores (sample)
+3. Cargar Empleados (sample)
+4. Crear Pedido ejemplo
+5. Mostrar Pedidos
+0. Salir
+Elija una opción:   1 - Proveedor A
+  2 - Proveedor B
+Ingrese id del proveedor para el pedido: Empleados disponibles:
+  1 - Ana Pérez
+  2 - Luis Gómez
+Ingrese id del empleado que crea el pedido (0 para ninguno): Ingrese fecha del pedido (YYYY-MM-DD): Materias primas disponibles:
+  1 - Caucho Natural @ 10
+  2 - Caucho Sintético @ 8.5
+  3 - Aditivo A @ 2
+Ingrese id de materia prima para añadir (0 para terminar): Materias primas disponibles:
+  1 - Caucho Natural @ 10
+  2 - Caucho Sintético @ 8.5
+  3 - Aditivo A @ 2
+Ingrese id de materia prima para añadir (0 para terminar): Pedido creado con id=1
+
+--- Gestión de Compra de Materia Prima (C++) ---
+1. Cargar Artículos (sample)
+2. Cargar Proveedores (sample)
+3. Cargar Empleados (sample)
+4. Crear Pedido ejemplo
+5. Mostrar Pedidos
+0. Salir
+Elija una opción: Order 1 - provider: Proveedor A date: 2025-11-05
+  - Caucho Natural @ 10
+
+--- Gestión de Compra de Materia Prima (C++) ---
+1. Cargar Artículos (sample)
+2. Cargar Proveedores (sample)
+3. Cargar Empleados (sample)
+4. Crear Pedido ejemplo
+5. Mostrar Pedidos
+0. Salir
+Elija una opción: 

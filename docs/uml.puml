@@ -1,0 +1,60 @@
+@startuml
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+
+' ===== CLASES =====
+abstract class Enterprise {
+  - name: String
+}
+
+class ControllerApp {
+  - rawMaterials: RawMaterial[]
+  - employees: Employee[]
+  - providers: Provider[]
+  - orders: Order[]
+  + loadRawMaterials()
+  + loadProviders()
+  + loadEmployees()
+  + createOrders()
+  + showOrders()
+  + {static} main(args: String[])
+}
+
+class Employee {
+  - name: String
+}
+
+class Order {
+  - id: int
+  - date: String
+  + addRawMaterial(material: RawMaterial)
+}
+
+class Provider {
+  - companyName: String
+}
+
+class RawMaterial {
+  - name: String
+  - price: double
+}
+
+' ===== RELACIONES =====
+
+' Empresa agrega empleados (ambos sobreviven)
+Enterprise "1" o-- "n" Employee : employs >
+
+' ControllerApp solo coordina (asociaciones)
+ControllerApp "1" -- "n" RawMaterial : manages >
+ControllerApp "1" -- "n" Employee : manages >
+ControllerApp "1" -- "n" Order : manages >
+ControllerApp "1" -- "n" Provider : manages >
+
+' Employee crea orders (asociación 1 a N)
+Employee "1" -- "n" Order : creates >
+
+' Orden tiene proveedor y materiales (agregación)
+Order "1" o-- "1" Provider : sent to >
+Order "1" o-- "n" RawMaterial : contains >
+
+@enduml

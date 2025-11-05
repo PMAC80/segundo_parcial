@@ -1,0 +1,3 @@
+C:/Users/migue/OneDrive/Escritorio/Algoritmos II/2do_parcial/build/CMakeFiles/goma_app.dir
+C:/Users/migue/OneDrive/Escritorio/Algoritmos II/2do_parcial/build/CMakeFiles/edit_cache.dir
+C:/Users/migue/OneDrive/Escritorio/Algoritmos II/2do_parcial/build/CMakeFiles/rebuild_cache.dir
